@@ -27,7 +27,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "2.1.1",
     "codemirror": "6.0.2",
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "idb-keyval": "6.3.0",
     "ignore": "7.0.14",
     "katex": "0.19.1",
